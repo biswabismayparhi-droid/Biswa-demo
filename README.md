@@ -1,3 +1,3 @@
 # Biswa-demo
 this is my forst git repository
-author-biswo
+author-biswo(gita autonopmous)
